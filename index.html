@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Classic Snake Game</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app">
+    <h1>Snake</h1>
+
+    <section class="panel" aria-label="Game status">
+      <p>Score: <strong id="score">0</strong></p>
+      <p>High Score: <strong id="high-score">0</strong></p>
+      <p>Status: <strong id="status">Ready</strong></p>
+    </section>
+
+    <canvas id="board" width="400" height="400" aria-label="Snake game board"></canvas>
+
+    <section class="controls">
+      <div class="button-row">
+        <button id="start-btn" type="button">Start / Restart</button>
+        <button id="pause-btn" type="button">Pause</button>
+      </div>
+      <p>Controls: Arrow Keys / WASD / Space</p>
+    </section>
+
+    <section class="touch-controls" aria-label="On-screen controls">
+      <button type="button" class="control-btn up" data-input="ArrowUp" aria-label="Move up">&#8593;</button>
+      <button type="button" class="control-btn left" data-input="ArrowLeft" aria-label="Move left">&#8592;</button>
+      <button type="button" class="control-btn down" data-input="ArrowDown" aria-label="Move down">&#8595;</button>
+      <button type="button" class="control-btn right" data-input="ArrowRight" aria-label="Move right">&#8594;</button>
+    </section>
+  </main>
+
+  <script src="snake-core.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>

@@ -1,0 +1,140 @@
+:root {
+  --bg: #f4efe6;
+  --card: #fffaf2;
+  --text: #202020;
+  --primary: #0f9d58;
+  --primary-dark: #0c7e46;
+  --grid: #edd8b6;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  font-family: "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: radial-gradient(circle at top, #fff7e7 0%, var(--bg) 65%);
+  color: var(--text);
+}
+
+.app {
+  width: min(92vw, 520px);
+  padding: 20px;
+  border-radius: 16px;
+  background: var(--card);
+  box-shadow: 0 16px 28px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.panel {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.panel p {
+  margin: 0;
+}
+
+#board {
+  width: 100%;
+  height: auto;
+  border: 2px solid var(--grid);
+  border-radius: 10px;
+  background: #fff;
+}
+
+.controls {
+  margin-top: 12px;
+  text-align: center;
+}
+
+.button-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+#start-btn,
+#pause-btn,
+.control-btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 10px 16px;
+  cursor: pointer;
+  color: #fff;
+  background: var(--primary);
+  font-size: 15px;
+}
+
+#start-btn:hover,
+#pause-btn:hover,
+.control-btn:hover {
+  background: var(--primary-dark);
+}
+
+#pause-btn:disabled {
+  cursor: default;
+  opacity: 0.6;
+}
+
+.controls p {
+  margin: 10px 0 0;
+  color: #555;
+}
+
+.touch-controls {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 68px));
+  justify-content: center;
+  gap: 8px;
+}
+
+.control-btn {
+  min-height: 52px;
+  padding: 0;
+  font-size: 22px;
+}
+
+.touch-controls .up {
+  grid-column: 2;
+}
+
+.touch-controls .left {
+  grid-column: 1;
+}
+
+.touch-controls .down {
+  grid-column: 2;
+}
+
+.touch-controls .right {
+  grid-column: 3;
+  grid-row: 2;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 16px;
+  }
+
+  .panel {
+    font-size: 15px;
+  }
+
+  .button-row {
+    flex-direction: column;
+  }
+}
